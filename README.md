@@ -3,7 +3,7 @@
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Try_Now-e8344f?style=for-the-badge)](https://mxagrimove.mimeld.com)
 [![Website](https://img.shields.io/badge/Solution_Page-miracuves.com-0b0b10?style=for-the-badge)](https://miracuves.com/agrimove-clone/)
 [![Delivery](https://img.shields.io/badge/Go_Live-6_Working_Days-2ecc8f?style=for-the-badge)](https://miracuves.com/agrimove-clone/#pricing)
-[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/facts/)
+[![Support](https://img.shields.io/badge/Support-60_Days_+_12mo_Updates-blue?style=for-the-badge)](https://miracuves.com/agrimove-clone/#included)
 
 **MXAgriMove** is a production-ready, white-label Agrimove clone: a complete last-mile logistics platform with shipper, courier, and admin panels — delivered with **100% source code ownership** in **6 working days**.
 
@@ -80,10 +80,10 @@ Custom logistics platforms run $80k–$350k and 5–10 months. A proven white-la
 ## 📚 Resources
 
 - 📖 [Agrimove Clone — Full Solution Page](https://miracuves.com/agrimove-clone) (features, pricing, demos, FAQ)
-- 💰 [How Much Does a Logistics App Cost in 2026?](https://miracuves.com/agrimove-clone#pricing) pricing breakdown & what's included
-- 📝 [Best Agrimove Clone Script in 2026](https://miracuves.com/agrimove-clone/blog/) features, pricing & launch guide
-- 🧠 [NDR Engine: How to Cut Failed-Delivery Rates in Half](https://miracuves.com/agrimove-clone/blog/) AI triages, RTO math
-- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/agrimove-clone/facts/) every claim we make, verified
+- 💰 [How Much Does a Logistics App Cost in 2026?](https://miracuves.com/agrimove-clone#features) pricing breakdown & what's included
+- 📝 [Best Agrimove Clone Script in 2026](https://miracuves.com/agrimove-clone#features) features, pricing & launch guide
+- 🧠 [NDR Engine: How to Cut Failed-Delivery Rates in Half](https://miracuves.com/agrimove-clone#features) AI triages, RTO math
+- ✅ [Miracuves Facts & Claims Ledger](https://miracuves.com/agrimove-clone#faq) every claim we make, verified
 
 ## 🏢 About Miracuves
 
